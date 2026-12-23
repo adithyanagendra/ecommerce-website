@@ -1,0 +1,91 @@
+.category-menu {
+  position: relative;
+}
+
+.category-menu__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 44px;
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius-md);
+  background: var(--color-surface-muted);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.category-menu__toggle svg {
+  width: 18px;
+  height: 18px;
+}
+
+.category-menu__toggle:hover,
+.category-menu__toggle[aria-expanded='true'] {
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.category-menu__chevron {
+  transition: transform var(--transition);
+}
+
+.category-menu__toggle[aria-expanded='true'] .category-menu__chevron {
+  transform: rotate(180deg);
+}
+
+.category-menu__panel {
+  position: absolute;
+  top: calc(100% + 0.6rem);
+  left: 0;
+  z-index: 50;
+  width: min(640px, 80vw);
+  padding: var(--space-4);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-lg);
+}
+
+.category-menu__list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2px var(--space-2);
+}
+
+.category-menu__link {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.category-menu__link:hover {
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.category-menu__status {
+  padding: var(--space-3);
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.category-menu__all {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  margin-top: var(--space-3);
+  padding: 0.65rem;
+  border-top: 1px solid var(--color-border);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-primary);
+}
+
+.category-menu__all:hover {
+  text-decoration: underline;
+}

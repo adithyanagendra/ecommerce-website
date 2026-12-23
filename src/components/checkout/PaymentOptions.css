@@ -1,0 +1,4 @@
+.payment-options {
+  display: grid;
+  gap: var(--space-4);
+}

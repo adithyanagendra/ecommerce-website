@@ -1,0 +1,121 @@
+.order-page__confirmation {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: var(--space-6);
+  text-align: center;
+}
+
+.order-page__confirmation-icon {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  margin-bottom: var(--space-4);
+  border-radius: 50%;
+  background: var(--color-success-soft);
+  color: var(--color-success);
+}
+
+.order-page__confirmation-icon svg {
+  width: 36px;
+  height: 36px;
+}
+
+.order-page__meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-bottom: var(--space-5);
+  padding: var(--space-4) var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.order-page__meta dt,
+.order-page__list dt {
+  font-size: var(--text-xs);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-text-subtle);
+}
+
+.order-page__meta dd,
+.order-page__list dd {
+  margin: 0.15rem 0 0;
+  font-weight: 600;
+}
+
+.order-page__id {
+  font-family: var(--font-mono);
+  overflow-wrap: anywhere;
+}
+
+.order-page__layout {
+  display: grid;
+  align-items: start;
+  gap: var(--space-5);
+}
+
+.order-page__details {
+  display: grid;
+  gap: var(--space-4);
+}
+
+.order-page__section {
+  padding: var(--space-5);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.order-page__heading {
+  margin-bottom: var(--space-3);
+  font-size: var(--text-lg);
+  font-weight: 700;
+}
+
+.order-page__address {
+  display: grid;
+  gap: 0.15rem;
+  font-style: normal;
+  color: var(--color-text-muted);
+}
+
+.order-page__address strong {
+  color: var(--color-text);
+}
+
+.order-page__contact {
+  margin-top: var(--space-2);
+  font-size: var(--text-sm);
+  overflow-wrap: anywhere;
+}
+
+.order-page__list {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.order-page__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+@media (min-width: 768px) {
+  .order-page__meta {
+    grid-template-columns: 1.5fr repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .order-page__layout {
+    grid-template-columns: minmax(0, 1fr) 400px;
+    gap: var(--space-6);
+  }
+}

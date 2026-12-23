@@ -1,0 +1,14 @@
+.shipping-form {
+  display: grid;
+  gap: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .shipping-form {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .shipping-form__field--wide {
+    grid-column: 1 / -1;
+  }
+}

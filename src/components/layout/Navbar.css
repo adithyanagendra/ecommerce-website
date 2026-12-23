@@ -1,0 +1,133 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  border-bottom: 1px solid var(--color-border);
+  background: rgb(255 255 255 / 0.94);
+  backdrop-filter: saturate(180%) blur(12px);
+}
+
+.navbar__inner {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  grid-template-areas:
+    'toggle brand actions'
+    'search search search';
+  align-items: center;
+  gap: var(--space-2) var(--space-2);
+  padding-block: var(--space-2) var(--space-3);
+}
+
+.navbar__menu-toggle {
+  grid-area: toggle;
+  margin-left: -0.5rem;
+}
+
+.navbar__brand {
+  grid-area: brand;
+}
+
+.navbar__categories,
+.navbar__links {
+  display: none;
+}
+
+.navbar__search {
+  grid-area: search;
+  min-width: 0;
+}
+
+.navbar__actions {
+  display: flex;
+  grid-area: actions;
+  align-items: center;
+  gap: var(--space-1);
+  margin-right: -0.5rem;
+}
+
+.navbar__link {
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-sm);
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: var(--color-text-muted);
+  transition: color var(--transition), background-color var(--transition);
+}
+
+.navbar__link:hover,
+.navbar__link.active {
+  color: var(--color-primary);
+}
+
+.navbar__link.active {
+  background: var(--color-primary-soft);
+}
+
+.navbar__icon-link {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--color-text);
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.navbar__icon-link svg {
+  width: 22px;
+  height: 22px;
+}
+
+.navbar__icon-link:hover,
+.navbar__icon-link.active {
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.navbar__badge {
+  position: absolute;
+  top: 3px;
+  right: 1px;
+  display: grid;
+  place-items: center;
+  min-width: 19px;
+  height: 19px;
+  padding: 0 5px;
+  border: 2px solid var(--color-surface);
+  border-radius: var(--radius-pill);
+  background: var(--color-accent);
+  color: #fff;
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+@media (min-width: 1024px) {
+  .navbar__inner {
+    grid-template-columns: auto auto minmax(0, 1fr) auto auto;
+    grid-template-areas: 'brand categories search links actions';
+    gap: var(--space-5);
+    min-height: var(--navbar-height);
+    padding-block: var(--space-2);
+  }
+
+  .navbar__menu-toggle {
+    display: none;
+  }
+
+  .navbar__categories {
+    display: block;
+    grid-area: categories;
+  }
+
+  .navbar__links {
+    display: flex;
+    grid-area: links;
+    gap: var(--space-1);
+  }
+
+  .navbar__actions {
+    margin-right: 0;
+  }
+}

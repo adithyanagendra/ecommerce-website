@@ -1,0 +1,35 @@
+.product-skeleton {
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+}
+
+.product-skeleton__image {
+  aspect-ratio: 1;
+  border-radius: 0;
+}
+
+.product-skeleton__body {
+  display: grid;
+  gap: 0.6rem;
+  padding: 0.9rem 1rem 1rem;
+}
+
+.product-skeleton__line {
+  height: 0.8rem;
+}
+
+.product-skeleton__line--short {
+  width: 40%;
+}
+
+.product-skeleton__line--medium {
+  width: 65%;
+}
+
+.product-skeleton__button {
+  height: 36px;
+  margin-top: 0.4rem;
+  border-radius: var(--radius-md);
+}

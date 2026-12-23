@@ -1,0 +1,23 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-shrink: 0;
+}
+
+.logo__mark {
+  width: 32px;
+  height: 32px;
+  color: var(--color-primary);
+}
+
+.logo__text {
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: var(--color-text);
+}
+
+.logo__accent {
+  color: var(--color-primary);
+}

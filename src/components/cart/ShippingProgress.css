@@ -1,0 +1,52 @@
+.shipping-progress {
+  display: grid;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-primary-soft);
+}
+
+.shipping-progress__message {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+}
+
+.shipping-progress__message svg {
+  width: 18px;
+  height: 18px;
+  margin-top: 1px;
+  color: var(--color-primary);
+}
+
+.shipping-progress__track {
+  height: 6px;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: rgb(79 70 229 / 0.15);
+}
+
+.shipping-progress__bar {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-primary);
+  transition: width 300ms ease;
+}
+
+.shipping-progress--unlocked {
+  background: var(--color-success-soft);
+}
+
+.shipping-progress--unlocked .shipping-progress__message svg {
+  color: var(--color-success);
+}
+
+.shipping-progress--unlocked .shipping-progress__track {
+  background: rgb(21 128 61 / 0.15);
+}
+
+.shipping-progress--unlocked .shipping-progress__bar {
+  background: var(--color-success);
+}

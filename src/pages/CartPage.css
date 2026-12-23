@@ -1,0 +1,20 @@
+.cart-page__layout {
+  display: grid;
+  align-items: start;
+  gap: var(--space-5);
+}
+
+.cart-page__items {
+  overflow: hidden;
+}
+
+.cart-page__continue {
+  justify-self: center;
+}
+
+@media (min-width: 1024px) {
+  .cart-page__layout {
+    grid-template-columns: minmax(0, 1fr) 380px;
+    gap: var(--space-6);
+  }
+}

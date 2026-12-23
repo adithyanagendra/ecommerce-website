@@ -1,0 +1,31 @@
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  font-size: var(--text-sm);
+  color: var(--color-text-muted);
+}
+
+.rating__stars {
+  display: inline-flex;
+  gap: 2px;
+  color: var(--color-star);
+}
+
+.rating__stars svg {
+  width: 0.85em;
+  height: 0.85em;
+}
+
+.rating__value {
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.rating--xs {
+  font-size: var(--text-xs);
+}
+
+.rating--md {
+  font-size: var(--text-base);
+}

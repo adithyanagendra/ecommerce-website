@@ -1,0 +1,36 @@
+.wishlist-button svg {
+  width: 18px;
+  height: 18px;
+  transition: fill var(--transition);
+}
+
+.wishlist-button--icon {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--color-surface);
+  color: var(--color-text-muted);
+  box-shadow: var(--shadow-md);
+  transition: color var(--transition), transform var(--transition);
+}
+
+.wishlist-button--icon:hover {
+  color: var(--color-danger);
+  transform: scale(1.08);
+}
+
+.wishlist-button--saved,
+.wishlist-button--saved:hover:not(:disabled) {
+  color: var(--color-danger);
+}
+
+.wishlist-button--saved svg {
+  fill: currentColor;
+}
+
+.wishlist-button--button.wishlist-button--saved {
+  border-color: var(--color-danger);
+  background: var(--color-danger-soft);
+}

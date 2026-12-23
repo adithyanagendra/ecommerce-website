@@ -1,0 +1,32 @@
+.quantity {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.quantity__button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-md);
+  color: var(--color-text);
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.quantity__button:hover:not(:disabled) {
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.quantity__button:disabled {
+  color: var(--color-text-subtle);
+}
+
+.quantity__value {
+  min-width: 2.25rem;
+  font-weight: 700;
+  text-align: center;
+}
